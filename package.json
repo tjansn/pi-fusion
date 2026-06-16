@@ -1,0 +1,65 @@
+{
+  "name": "pi-fusion",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Fusion-style multi-model research panels for pi: run parallel child agents, judge their outputs, and synthesize a final answer.",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi",
+    "fusion",
+    "subagents",
+    "multi-model",
+    "research",
+    "deep-research"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tjansn/pi-fusion.git"
+  },
+  "homepage": "https://github.com/tjansn/pi-fusion#readme",
+  "bugs": {
+    "url": "https://github.com/tjansn/pi-fusion/issues"
+  },
+  "files": [
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "SECURITY.md",
+    "CODE_OF_CONDUCT.md",
+    "config.json.example",
+    "extensions/fusion/**/*.ts",
+    "examples/**/*"
+  ],
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "pack:check": "npm pack --dry-run",
+    "smoke": "PI_FUSION_NO_STARTUP_UI=1 pi -e . --list-models",
+    "smoke:web": "PI_FUSION_NO_STARTUP_UI=1 pi -e . -p \"/fusion-web\""
+  },
+  "pi": {
+    "extensions": [
+      "./extensions/fusion/index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*",
+    "typebox": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*",
+    "@types/node": "^24.0.0",
+    "typescript": "^5.8.0",
+    "typebox": "*"
+  }
+}

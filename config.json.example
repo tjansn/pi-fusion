@@ -1,0 +1,43 @@
+{
+  "panelModels": [
+    "google/gemini-3-flash-preview",
+    "moonshotai/kimi-k2.6",
+    "deepseek/deepseek-v4-pro"
+  ],
+  "judgeModel": "anthropic/claude-opus-4-5",
+  "synthesizerModel": "anthropic/claude-opus-4-5",
+  "panelTools": [
+    "read",
+    "grep",
+    "find",
+    "ls",
+    "web_search",
+    "fetch_content",
+    "get_search_content",
+    "code_search"
+  ],
+  "judgeTools": [
+    "read",
+    "grep",
+    "find",
+    "ls",
+    "web_search",
+    "fetch_content",
+    "get_search_content",
+    "code_search"
+  ],
+  "synthesisTools": [],
+  "defaultPanelSize": 3,
+  "childExtensions": [],
+  "childRunner": "auto",
+  "anthropicRunner": "auto",
+  "claudeCommand": "claude",
+  "claudePermissionMode": null,
+  "codexCommand": "codex",
+  "ollamaCommand": "ollama",
+  "maxConcurrency": 4,
+  "childTimeoutMs": 900000,
+  "confirmBeforeRun": true,
+  "startupUi": false,
+  "blockedDomains": []
+}

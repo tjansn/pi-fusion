@@ -1,0 +1,21 @@
+# local/editor noise
+.DS_Store
+*.swp
+*.swo
+
+# local pi project state and presets
+.pi/
+
+# dependencies/build artifacts
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+*.tgz
+
+# logs/temp
+*.log
+.env
+.env.*
+!.env.example
+/tmp/

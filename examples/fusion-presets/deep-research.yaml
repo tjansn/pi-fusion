@@ -1,0 +1,17 @@
+# Example pi-fusion preset for web/research work.
+# Copy to ~/.pi/agent/fusion-presets/deep-research.yaml and edit model names
+# for the models available in your pi/Claude Code/Codex/Ollama setup.
+panelSize: 3
+models:
+  - model: claude/sonnet
+    thinking: high
+  - model: codex/pro-latest
+    thinking: medium
+  - model: google/gemini-3-flash-preview
+    thinking: high
+judgeModel:
+  model: claude/opus
+  thinking: high
+synthesizerModel:
+  model: claude/sonnet
+  thinking: high
